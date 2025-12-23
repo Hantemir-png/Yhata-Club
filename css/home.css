@@ -1,0 +1,77 @@
+.home {
+	padding: 39px 0 120px;
+}
+.home-title {
+	color: rgb(22, 49, 82);
+	font-family: Noto Sans, sans-serif;
+	font-style: italic;
+	font-size: 44px;
+	font-weight: 400;
+	letter-spacing: 3%;
+	margin-left: 100px;
+}
+.home-content {
+	width: calc(100% - 100px);
+	height: 426px;
+	background: skyblue url('../assets/images/homeBg.png') center/cover no-repeat;
+	margin-top: 10px;
+	position: relative;
+}
+.home-content-title {
+	margin-top: 10px;
+	margin-left: 100px;
+color: black;
+	font-family: Noto Sans, sans-serif;
+	font-style: italic;
+	font-size: 44px;
+	font-weight: 400;
+	letter-spacing: 3%;
+}
+.home-content-btns {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	column-gap: 0.5px;
+}
+.home-content-btn {
+	width: 98px;
+	height: 76px;
+	font-size: 24px;
+	border: none;
+	transition: 1s;
+}
+.home-content-btn:hover {
+	background-color: black;
+	color: white;
+	transition: 1s;
+}
+.home-content-links {
+	display: flex;
+	position: absolute;
+	right: -200px;
+	transform: rotate(90deg) translateY(50%);
+	column-gap: 30px;
+	top: 50%;
+}
+.home-content-link {
+	color: rgb(22, 49, 82);
+	font-family: Noto Sans, sans-serif;
+	font-size: 14px;
+	font-weight: 600;
+	letter-spacing: 3%;
+	text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+	.home-title, .home-content-title {
+		font-size: 30px;
+	}
+	.home-content-links {
+	  right: -120px;
+	  top: 40%;
+  }
+	.home-content {
+	width: calc(100% - 30px);
+}
+}
